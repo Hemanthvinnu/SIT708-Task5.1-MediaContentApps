@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/dashboardFragment"
+        android:icon="@android:drawable/ic_menu_view"
+        android:title="@string/dashboard" />
+    <item
+        android:id="@+id/sportsHomeFragment"
+        android:icon="@android:drawable/ic_menu_info_details"
+        android:title="@string/sports_news" />
+    <item
+        android:id="@+id/bookmarksFragment"
+        android:icon="@android:drawable/btn_star"
+        android:title="@string/bookmarks" />
+    <item
+        android:id="@+id/iStreamEntryFragment"
+        android:icon="@android:drawable/ic_media_play"
+        android:title="@string/istream_title" />
+</menu>

@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/dashboardFragment">
+
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.heman.sit708eventplanner.ui.DashboardFragment"
+        android:label="@string/dashboard" />
+
+    <fragment
+        android:id="@+id/sportsHomeFragment"
+        android:name="com.heman.sit708eventplanner.ui.SportsHomeFragment"
+        android:label="@string/sports_news">
+        <action
+            android:id="@+id/action_sportsHomeFragment_to_storyDetailFragment"
+            app:destination="@id/storyDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/storyDetailFragment"
+        android:name="com.heman.sit708eventplanner.ui.StoryDetailFragment"
+        android:label="@string/story_detail">
+        <argument
+            android:name="storyId"
+            android:defaultValue="-1"
+            app:argType="integer" />
+        <action
+            android:id="@+id/action_storyDetailFragment_self"
+            app:destination="@id/storyDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/bookmarksFragment"
+        android:name="com.heman.sit708eventplanner.ui.BookmarksFragment"
+        android:label="@string/bookmarks_title">
+        <action
+            android:id="@+id/action_bookmarksFragment_to_storyDetailFragment"
+            app:destination="@id/storyDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/iStreamEntryFragment"
+        android:name="com.heman.sit708eventplanner.ui.IStreamEntryFragment"
+        android:label="@string/istream_title">
+        <action
+            android:id="@+id/action_iStreamEntryFragment_to_loginFragment"
+            app:destination="@id/loginFragment" />
+        <action
+            android:id="@+id/action_iStreamEntryFragment_to_iStreamHomeFragment"
+            app:destination="@id/iStreamHomeFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.heman.sit708eventplanner.ui.LoginFragment"
+        android:label="@string/login_title">
+        <action
+            android:id="@+id/action_loginFragment_to_signupFragment"
+            app:destination="@id/signupFragment" />
+        <action
+            android:id="@+id/action_loginFragment_to_iStreamHomeFragment"
+            app:destination="@id/iStreamHomeFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/signupFragment"
+        android:name="com.heman.sit708eventplanner.ui.SignupFragment"
+        android:label="@string/signup_title" />
+
+    <fragment
+        android:id="@+id/iStreamHomeFragment"
+        android:name="com.heman.sit708eventplanner.ui.IStreamHomeFragment"
+        android:label="@string/istream_title">
+        <argument
+            android:name="videoUrl"
+            android:defaultValue=""
+            app:argType="string" />
+        <action
+            android:id="@+id/action_iStreamHomeFragment_to_playlistFragment"
+            app:destination="@id/playlistFragment" />
+        <action
+            android:id="@+id/action_iStreamHomeFragment_to_loginFragment"
+            app:destination="@id/loginFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/playlistFragment"
+        android:name="com.heman.sit708eventplanner.ui.PlaylistFragment"
+        android:label="@string/my_playlist">
+        <action
+            android:id="@+id/action_playlistFragment_to_iStreamHomeFragment"
+            app:destination="@id/iStreamHomeFragment" />
+        <action
+            android:id="@+id/action_playlistFragment_to_loginFragment"
+            app:destination="@id/loginFragment" />
+    </fragment>
+</navigation>

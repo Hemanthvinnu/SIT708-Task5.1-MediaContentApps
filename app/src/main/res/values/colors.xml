@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="planner_primary">#0F4C81</color>
+    <color name="planner_on_primary">#FFFFFF</color>
+    <color name="planner_primary_container">#D9E9F6</color>
+    <color name="planner_on_primary_container">#05233D</color>
+    <color name="planner_secondary">#51606F</color>
+    <color name="planner_background">#F4F7FB</color>
+    <color name="planner_surface">#FFFFFF</color>
+    <color name="planner_error">#BA1A1A</color>
+    <color name="bottom_nav_selected">#0F4C81</color>
+    <color name="bottom_nav_unselected">#7A7A7A</color>
+</resources>
